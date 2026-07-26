@@ -21,8 +21,8 @@ spawn-at-startup "fcitx5" "-d"
 // spawn-at-startup "hyprlock"
 
 cursor {
-  xcursor-theme "Bibata-Modern-Classic"
-  xcursor-size 24
+  xcursor-theme "Bibata-Modern-Ice"
+  xcursor-size 20
 }
 
 hotkey-overlay {

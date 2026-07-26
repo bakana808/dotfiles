@@ -53,6 +53,13 @@ window-rule {
     // block-out-from "screencast"
 }
 
+// Fixes Steam notifications
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+    default-floating-position x=0 y=0 relative-to="bottom-right"
+    open-focused false
+}
+
 window-rule {
     match app-id="dev.noctalia.Noctalia"
     open-floating true

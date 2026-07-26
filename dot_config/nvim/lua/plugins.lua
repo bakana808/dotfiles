@@ -443,7 +443,7 @@ return {
         copilot = {},
         -- gdtoolkit = {},
         ['gdscript-formatter'] = {},
-        jedi_language_server = {},
+        ruff = {},
         rust_analyzer = {
           settings = {},
           on_attach = function(client, bufnr)
@@ -997,10 +997,16 @@ return {
     opts = {},
     keys = {
       {
-        '<leader>z',
+        '<leader>Z',
         '<cmd>OverseerRun<cr><cmd>OverseerOpen!<cr>',
         mode = { 'n' },
-        desc = 'Run Task',
+        desc = 'Run Task (Overseer)',
+      },
+      {
+        '<leader>z',
+        '<cmd>OverseerToggle<cr>',
+        mode = { 'n' },
+        desc = 'Toggle Task List (Overseer)',
       },
     },
   },
