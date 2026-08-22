@@ -1,4 +1,5 @@
 return {
+  -- require 'plugins.base16',
   { -- Detect tabstop and shiftwidth automatically
     'NMAC427/guess-indent.nvim',
     config = function()
@@ -411,10 +412,7 @@ return {
       --        For example, to see the options for `lua_ls`, you could go to: https://luals.github.io/wiki/settings/
       local servers = {
         clangd = {},
-        -- gopls = {},
-        -- pyright = {},
-        -- rust_analyzer = {},
-        -- ... etc. See `:help lspconfig-all` for a list of all the pre-configured LSPs
+        -- See `:help lspconfig-all` for a list of all the pre-configured LSPs
         --
         -- Some languages (like typescript) have entire language plugins that can be useful:
         --    https://github.com/pmizio/typescript-tools.nvim
@@ -440,7 +438,7 @@ return {
         qmlls = {
           cmd = { 'qmlls', '-E' },
         },
-        copilot = {},
+        -- copilot = {},
         -- gdtoolkit = {},
         ['gdscript-formatter'] = {},
         ruff = {},
@@ -544,6 +542,11 @@ return {
         --
         -- You can use 'stop_after_first' to run the first available formatter from the list
         -- javascript = { "prettierd", "prettier", stop_after_first = true },
+      },
+      formatters = {
+        ['gdscript-formatter'] = {
+          prepend_args = { '--verify-structure' },
+        },
       },
     },
   },
@@ -687,7 +690,7 @@ return {
       ---@diagnostic disable-next-line: missing-fields
       require('catppuccin').setup {
         flavour = 'mocha',
-        -- transparent_background = true,
+        transparent_background = true,
       }
       -- require('gruvbox').setup {
       --   -- transparent_mode = true,
@@ -919,10 +922,10 @@ return {
     'Makaze/watch.nvim',
     cmd = { 'WatchStart', 'WatchStop', 'WatchFile' },
   },
-  { 'github/copilot.vim' },
+  -- { 'github/copilot.vim' },
   {
     'folke/sidekick.nvim',
-    dependencies = { 'github/copilot.vim' },
+    -- dependencies = { 'github/copilot.vim' },
     event = 'InsertLeave',
     opts = {
       nes = {
