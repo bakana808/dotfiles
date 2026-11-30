@@ -12,6 +12,8 @@ include "keybinds.kdl"
 spawn-at-startup "noctalia"
 // needed to support typing in other languages
 spawn-at-startup "fcitx5" "-d"
+spawn-at-startup "sunshine"
+spawn-at-startup "syncthing"
 
 // spawn-at-startup "dbus-update-activation-environment" "--systemd" "--all"
 // spawn-at-startup "qs" "-c" "ii"
